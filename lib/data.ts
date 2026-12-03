@@ -10,7 +10,7 @@ export const navLinks = [
       { label: 'SR Industrial Corp', href: '/industrial' },
     ],
   },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export const carouselSlides = [
